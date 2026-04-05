@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "task": "Write a technical blog post explaining how transformers work to a software engineer audience. Cover attention mechanism, positional encoding, and training. Make it engaging.",
+        "category": "writing",
+        "difficulty": "medium"
+    },
+    {
+        "id": 2,
+        "task": "A company is deciding between building an AI feature in-house vs buying from a vendor. Analyze both options considering cost, time-to-market, quality, maintenance, data privacy, and competitive advantage.",
+        "category": "analysis",
+        "difficulty": "hard"
+    },
+    {
+        "id": 3,
+        "task": "A team has $50K budget and needs to choose between three database options for a new project: PostgreSQL (free, managed on RDS), MongoDB Atlas (usage-based), or Supabase (fixed tier). Data is semi-structured, read-heavy, with expected 10K users in year 1. Recommend the best option with full reasoning.",
+        "category": "decision",
+        "difficulty": "hard"
+    }
+]
